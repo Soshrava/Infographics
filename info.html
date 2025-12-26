@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografik Shivam Raval - KQ Automation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/lucide.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .no-print { display: none; }
+            .page-break { page-break-before: always; }
+        }
+
+        .gradient-header {
+            background: linear-gradient(to right, #064e3b, #15803d);
+        }
+    </style>
+</head>
+<body class="bg-slate-100 p-4 md:p-10 flex flex-col items-center">
+
+    <!-- Download Instruction (Only visible in browser) -->
+    <div class="no-print mb-6 bg-emerald-100 border border-emerald-200 p-4 rounded-xl text-emerald-800 text-sm max-w-5xl w-full flex justify-between items-center">
+        <span><strong>Tipp für PDF:</strong> Drücken Sie <code>Strg + P</code> (Windows) oder <code>Cmd + P</code> (Mac), wählen Sie "Als PDF speichern" und aktivieren Sie unter "Mehr Einstellungen" die <strong>Hintergrundgrafiken</strong>.</span>
+        <button onclick="window.print()" class="bg-emerald-700 text-white px-4 py-2 rounded-lg font-bold hover:bg-emerald-800 transition-colors">Jetzt Drucken/Speichern</button>
+    </div>
+
+    <!-- Main Infographic Container -->
+    <div class="max-w-5xl w-full bg-white shadow-2xl rounded-[2rem] overflow-hidden border border-green-200 print-shadow">
+        
+        <!-- Header -->
+        <header class="gradient-header p-10 text-white text-center">
+            <div class="flex justify-center mb-4">
+                <i data-lucide="user-check" class="w-14 h-14 text-green-300 opacity-80"></i>
+            </div>
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-3 tracking-tight">
+                SHIVAM RAVAL <span class="text-green-300">&</span> KQ AUTOMATION
+            </h1>
+            <p class="text-xl md:text-2xl font-light opacity-90 max-w-3xl mx-auto">
+                Warum ich die ideale Besetzung für Ihren Erfolg in Mönchengladbach und ganz Europa bin.
+            </p>
+        </header>
+
+        <!-- Content Grid -->
+        <div class="grid md:grid-cols-2">
+            
+            <!-- Left Side: Competencies -->
+            <section class="p-8 border-r border-green-100 bg-green-50/20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="bg-emerald-600 p-2 rounded-lg text-white">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-emerald-900 uppercase tracking-wide">Meine Kompetenz für Sie</h2>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-emerald-600">
+                        <h3 class="font-bold text-emerald-800 mb-1">Erprobter Automatisierungs-Experte</h3>
+                        <p class="text-sm text-slate-600 italic leading-relaxed">Meine Erfahrung bei der Espera-Werke GmbH garantiert eine fehlerfreie Validierung Ihrer komplexen Wiege- und Etikettiersysteme ab dem ersten Tag.</p>
+                    </div>
+
+                    <!-- Statistics Block -->
+                    <div class="bg-emerald-600/5 p-6 rounded-2xl border border-emerald-100">
+                        <p class="text-xs font-bold text-emerald-700 uppercase mb-4 text-center tracking-widest">Messbare Erfolge für Ihren Standort</p>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="text-center">
+                                <div class="text-3xl font-black text-emerald-700">-50%</div>
+                                <div class="text-[10px] uppercase font-bold text-slate-500 leading-tight mt-1">Prozess-<br>aufwand</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-black text-emerald-700">-30%</div>
+                                <div class="text-[10px] uppercase font-bold text-slate-500 leading-tight mt-1">Reklamations-<br>quote</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-black text-emerald-700">-27%</div>
+                                <div class="text-[10px] uppercase font-bold text-slate-500 leading-tight mt-1">Fehler-<br>rate</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-5">
+                        <div class="flex items-start gap-4 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="text-emerald-600 shrink-0 mt-0.5 w-5 h-5"></i>
+                            <span><strong>Six Sigma Präzision:</strong> Als zertifizierter Green Belt optimiere ich Ihre Serviceprozesse nachhaltig und methodisch.</span>
+                        </div>
+                        <div class="flex items-start gap-4 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="text-emerald-600 shrink-0 mt-0.5 w-5 h-5"></i>
+                            <span><strong>Strukturierte Problemlösung:</strong> Belegte Fähigkeit, auch für komplexe technische Herausforderungen schnell die richtige Lösung zu finden.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Side: Requirements Match -->
+            <section class="p-8">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="bg-green-700 p-2 rounded-lg text-white">
+                        <i data-lucide="target" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-emerald-900 uppercase tracking-wide">Ihr Bedarf – Meine Lösung</h2>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="flex gap-5 p-4 hover:bg-green-50 transition-colors rounded-2xl border border-transparent hover:border-green-100">
+                        <div class="bg-green-100 p-4 rounded-full h-fit shrink-0">
+                            <i data-lucide="wrench" class="text-green-700 w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-lg decoration-green-300 underline underline-offset-8 decoration-2">Technischer Allrounder</h4>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Umfassende Kenntnisse in Mechanik und Elektrik zur Wartung innovativer Klebe- und Plasmasysteme.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 p-4 hover:bg-green-50 transition-colors rounded-2xl border border-transparent hover:border-green-100">
+                        <div class="bg-green-100 p-4 rounded-full h-fit shrink-0">
+                            <i data-lucide="globe" class="text-green-700 w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-lg decoration-green-300 underline underline-offset-8 decoration-2">Europäische Präsenz</h4>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Vollste Reisebereitschaft für Ihre Kunden in ganz Europa – professionelles Auftreten vor Ort ist garantiert.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 p-4 hover:bg-green-50 transition-colors rounded-2xl border border-transparent hover:border-green-100">
+                        <div class="bg-green-100 p-4 rounded-full h-fit shrink-0">
+                            <i data-lucide="zap" class="text-green-700 w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-lg decoration-green-300 underline underline-offset-8 decoration-2">Kommunikationsstark</h4>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Sichere Korrespondenz in Deutsch und Englisch für ein reibungsloses internationales Teamwork.</p>
+                        </div>
+                    </div>
+
+                    <!-- Mobility Badge -->
+                    <div class="mt-10 p-6 bg-emerald-900 text-white rounded-2xl flex items-center justify-between shadow-xl">
+                        <div>
+                            <p class="text-[11px] uppercase font-bold text-green-300 opacity-80 mb-1 tracking-widest">Status: Sofort Einsetzbar</p>
+                            <span class="text-lg font-bold">100% MOBILITÄT & FLEXIBILITÄT</span>
+                        </div>
+                        <div class="bg-white/20 p-3 rounded-xl">
+                            <i data-lucide="globe" class="w-8 h-8"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer Contact Info -->
+        <footer class="bg-emerald-50 p-8 flex flex-col md:flex-row items-center justify-between gap-8 border-t border-green-100">
+            <div class="text-center md:text-left">
+                <p class="text-emerald-900 font-extrabold text-2xl mb-1">Shivam Raval</p>
+                <p class="text-emerald-700 font-semibold text-md">M.Sc. Maschinenbau vert. in Produktion und Logistik</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-5">
+                <a href="tel:+4917613422541" aria-label="Call Shivam Raval" class="flex items-center gap-3 bg-white border border-green-200 px-6 py-3 rounded-full text-emerald-800 font-bold shadow-sm hover:shadow-md transition-all">
+                    <i data-lucide="phone" class="w-5 h-5 text-emerald-600" aria-hidden="true"></i>
+                    +49 176 13422541
+                </a>
+                <a href="https://www.linkedin.com/in/shivamraval9/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile (opens in new tab)" class="flex items-center gap-3 bg-emerald-700 px-6 py-3 rounded-full text-white font-bold shadow-lg hover:bg-emerald-800 transition-all">
+                    <i data-lucide="linkedin" class="w-5 h-5" aria-hidden="true"></i>
+                    LinkedIn Profil
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Initialize Lucide icons and mark them decorative for screen readers
+        lucide.createIcons();
+        document.querySelectorAll('svg[data-lucide]').forEach(svg => svg.setAttribute('aria-hidden', 'true'));
+    </script>
+</body>
+</html>
